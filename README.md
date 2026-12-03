@@ -35,3 +35,8 @@ This project focuses on analyzing food delivery data to understand delivery perf
 🎯 Objective
 
 To analyze food delivery performance and derive meaningful insights using data analytics tools.
+
+
+## 📸 Power BI Dashboard Preview
+
+![Food Delivery Dashboard](Food%20delivery%20data%20analysis%20dashboard.png)
